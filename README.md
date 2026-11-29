@@ -23,6 +23,10 @@ A Java web application demonstrating JavaBeans and JSP.
 - Apache Tomcat 7
 - Eclipse Mars
 
+## Run locally
+
+Import the repository into Eclipse as an existing web project. Configure a Java 8 runtime and Tomcat 7, add the project to the server, and open `ColorForm.html` under the deployed web application context. The HTML form and JSP examples are in `WebContent/`.
+
 ## Course
 
 CST 3519 - Advanced Web Client Technology
