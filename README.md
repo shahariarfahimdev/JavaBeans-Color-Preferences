@@ -36,3 +36,9 @@ Fall 2026
 ## Developer
 
 Shahariar Fahim
+
+## Portfolio navigation
+
+**Applied development · Project 12 of 27.** JSP and JavaBeans scope demonstration.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
